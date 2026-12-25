@@ -1,0 +1,34 @@
+command: ls exists missing
+  [term_out] exists;
+  [term_err] ls: cannot access 'missing': No such file or directory;
+command: ls exists missing > o.txt
+  [term_out] 
+  [term_err] ls: cannot access 'missing': No such file or directory;
+  [o.txt] exists;
+command: ls exists missing >> append.txt
+  [term_out] 
+  [term_err] ls: cannot access 'missing': No such file or directory;
+  [append.txt] old;exists;
+command: ls exists missing 2> e.txt
+  [term_out] exists;
+  [term_err] 
+  [e.txt] ls: cannot access 'missing': No such file or directory;
+command: ls exists missing > a.txt 2>&1
+  [term_out] 
+  [term_err] 
+  [a.txt] ls: cannot access 'missing': No such file or directory;exists;
+command: ls exists missing 2>&1 > b.txt
+  [term_out] ls: cannot access 'missing': No such file or directory;
+  [term_err] 
+  [b.txt] exists;
+command: cat < input.txt
+  [term_out] input_line;
+  [term_err] 
+command: sh -c "echo three >&3" 3> fd3.txt
+  [term_out] 
+  [term_err] 
+  [fd3.txt] three;
+command: sh -c "echo nine >&9" 9> fd9.txt
+  [term_out] 
+  [term_err] 
+  [fd9.txt] nine;

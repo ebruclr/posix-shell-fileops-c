@@ -1,0 +1,12 @@
+== linked, tracking on
+Total: 1048576 bytes (1024.00 KiB, 1.00 MiB)
+Files: 1  Directories: 1  Skipped hard links: 4  Errors: 0
+== linked, tracking off
+Total: 5242880 bytes (5120.00 KiB, 5.00 MiB)
+Files: 5  Directories: 1  Skipped hard links: 0  Errors: 0
+== plain, tracking on
+Total: 1048576 bytes (1024.00 KiB, 1.00 MiB)
+Files: 1  Directories: 1  Skipped hard links: 0  Errors: 0
+== plain, tracking off
+Total: 1048576 bytes (1024.00 KiB, 1.00 MiB)
+Files: 1  Directories: 1  Skipped hard links: 0  Errors: 0
